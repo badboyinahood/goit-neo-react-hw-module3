@@ -1,0 +1,26 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 260px;
+  padding: 12px;
+
+  border: 2px solid #000;
+  border-radius: 8px;
+
+  background-color: #eaeaea;
+}
+
+.item span {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.item button {
+  padding: 6px 10px;
+  border: 2px solid #888;
+  background-color: #f0f0f0;
+  cursor: pointer;
+}

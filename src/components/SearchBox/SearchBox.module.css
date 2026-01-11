@@ -1,0 +1,14 @@
+.search {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.search input {
+  margin-top: 4px;
+  padding: 6px;
+  border: 1px solid #888;
+  border-radius: 4px;
+}
